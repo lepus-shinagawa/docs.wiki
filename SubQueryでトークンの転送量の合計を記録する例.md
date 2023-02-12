@@ -11,7 +11,7 @@
   - ![lepus_mappingHandlers_ts_at_main_·_lepus-shinagawa_lepus](https://user-images.githubusercontent.com/6725960/218296991-5f8e4908-9f96-4303-85f9-d37f800404fd.png)
 - ビルドする
   - yarn build
-- 各種サービスを起動する
+- 各種サービスを起動する。ビルドしただけでは反映されないので、ビルドするたびに実行する
   - docker compose down
   - docker compose up -d
 - 保存されているデータを確認する
